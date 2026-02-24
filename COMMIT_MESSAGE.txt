@@ -1,0 +1,34 @@
+🍯 Initial Release: DASM Honeypot - The Endless SQL Injection Trap
+
+A self-mutating, self-perpetuating SQL injection honeypot that creates an 
+endless hole for attackers to fall into. Built with Go 1.26, this honeypot:
+
+✨ Features:
+- Detects top 10 SQL injection attack patterns (UNION, Boolean, Time-based, etc.)
+- Self-mutating responses to prevent pattern recognition
+- Progressive disclosure to keep attackers engaged
+- Comprehensive attack logging and threat intelligence collection
+- Enticing database names as bait
+- Docker containerization for easy deployment
+
+🎯 Core Components:
+- SQL injection detector with pattern matching
+- Fake database response generator
+- Mutation engine for adaptive responses
+- Structured JSON logging system
+- HTTP server with multiple vulnerable endpoints
+
+🚀 Quick Start:
+- ./buildme.sh - Build Docker image
+- ./runme-local.sh - Run locally on port 8080
+- ./test-honeypot.sh - Test the honeypot
+
+📚 Documentation:
+- Comprehensive README with architecture and usage
+- HONEYPOTS.md for community showcase
+- Build plans and architecture docs
+- Usage guides and quick start
+
+Inspired by: "Watching a script kiddie attack your honeypot is better than Netflix."
+
+Version: 0.1.0

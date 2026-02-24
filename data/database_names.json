@@ -1,0 +1,118 @@
+{
+  "database_names": {
+    "production_like": [
+      "prod_customer_data",
+      "internal_billing_v2",
+      "legacy_user_db",
+      "staging_payment_gateway",
+      "archive_employee_records",
+      "production_backend",
+      "main_application_db",
+      "core_system_data"
+    ],
+    "alluring_subtle": [
+      "corp_financial_2024",
+      "partner_integration_db",
+      "compliance_audit_logs",
+      "api_credentials_store",
+      "backup_user_profiles",
+      "vendor_management_system",
+      "client_relationship_db",
+      "transaction_history_2024",
+      "enterprise_data_warehouse",
+      "integration_service_db"
+    ],
+    "hidden_gems": [
+      "_temp_admin_access",
+      "dev_secret_keys",
+      "migration_old_passwords",
+      "test_production_copy",
+      "old_customer_pii",
+      ".backup_config",
+      "temp_credentials",
+      "legacy_auth_tokens",
+      "staging_prod_mirror",
+      "archive_sensitive_data"
+    ],
+    "enticing_but_realistic": [
+      "user_management_system",
+      "payment_processing_db",
+      "customer_portal_data",
+      "admin_control_panel",
+      "api_key_registry",
+      "session_storage_db",
+      "authentication_service",
+      "authorization_cache",
+      "user_preferences_db",
+      "activity_logging_db"
+    ]
+  },
+  "table_names": {
+    "users": [
+      "users",
+      "user_accounts",
+      "user_credentials",
+      "user_profiles",
+      "account_holders",
+      "registered_users",
+      "user_authentication"
+    ],
+    "sensitive": [
+      "passwords",
+      "credit_cards",
+      "payment_info",
+      "personal_data",
+      "ssn_records",
+      "tax_information",
+      "bank_accounts"
+    ],
+    "admin": [
+      "admin_users",
+      "administrators",
+      "admin_access",
+      "super_users",
+      "system_admins",
+      "privileged_accounts"
+    ],
+    "common": [
+      "products",
+      "orders",
+      "transactions",
+      "invoices",
+      "customers",
+      "employees",
+      "departments"
+    ]
+  },
+  "column_names": {
+    "authentication": [
+      "username",
+      "password",
+      "email",
+      "user_id",
+      "login",
+      "passwd",
+      "pwd",
+      "hash",
+      "salt"
+    ],
+    "personal": [
+      "first_name",
+      "last_name",
+      "ssn",
+      "dob",
+      "address",
+      "phone",
+      "credit_card",
+      "cvv"
+    ],
+    "admin": [
+      "admin_id",
+      "admin_username",
+      "admin_password",
+      "privileges",
+      "access_level",
+      "role"
+    ]
+  }
+}
