@@ -2,6 +2,12 @@
 
 > *"Watching a script kiddie attack your honeypot is better than Netflix."* - Jose Luis Flores
 
+## 💡 Inspiration
+
+**Inspired by the Post from: [Jose Luis Flores](https://www.linkedin.com/posts/joseluisfloresflores_watching-a-script-kiddie-attack-your-honeypot-activity-7431329490976460801-9PfZ?utm_source=share&utm_medium=member_desktop&rcm=ACoAAA94WcwBIoRdkhsyHAtAYWz6dGV6CIJWnoE)** - He's really good!
+
+This project was born from Jose's brilliant LinkedIn post about watching script kiddies attack honeypots. His description of SOC analysts watching attackers celebrate breaking into an empty room perfectly captures the spirit of defensive security. Check out his content - he shares incredible cybersecurity insights!
+
 ## 🎪 Show Me Your Honeypot!
 
 **We want to see YOUR honeypot!** 🚀
