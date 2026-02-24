@@ -13,11 +13,17 @@ This project was born from Jose's brilliant LinkedIn post about watching script 
 **We want to see YOUR honeypot!** 🚀
 
 This project is all about creativity, learning, and having fun with cybersecurity. Whether you've built:
-- A SQL injection honeypot (like this one!)
-- An SSH honeypot
-- A web application honeypot
-- A custom deception system
-- Something completely unique
+- **SQL Injection** honeypots (like our starter!)
+- **SSH/Telnet** honeypots
+- **Web Application** honeypots
+- **IDAM/Authentication** honeypots
+- **API** honeypots
+- **Database** honeypots (MySQL, PostgreSQL, MongoDB, etc.)
+- **FTP/SMTP** honeypots
+- **Docker/Container** honeypots
+- **IoT Device** honeypots
+- **Custom deception systems**
+- **Something completely unique!**
 
 **We want to showcase it!**
 
@@ -34,7 +40,9 @@ Check out [HONEYPOTS.md](HONEYPOTS.md) to see other community honeypots and add 
 
 ## 🎯 Project Vision
 
-This is a **self-perpetuating, self-mutating SQL injection honeypot** that creates an endless hole for attackers to fall into. Think of it as a digital tar pit that wastes attacker time, resources, and gives them a false sense of victory while we collect free threat intelligence.
+This project **started with a self-perpetuating, self-mutating SQL injection honeypot** that creates an endless hole for attackers to fall into. Think of it as a digital tar pit that wastes attacker time, resources, and gives them a false sense of victory while we collect free threat intelligence.
+
+**But this is just the beginning!** We're building a community showcase of all types of honeypots - SQL injection, SSH, web applications, IDAM/authentication, APIs, databases, and more. The goal is to create an endless collection of rabbit holes for attackers to fall into, each more creative than the last!
 
 ### The Concept (Inspired by Real SOC Stories)
 
