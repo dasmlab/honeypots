@@ -10,17 +10,21 @@ RUN apk add --no-cache git ca-certificates tzdata
 COPY go.mod go.sum ./
 RUN go mod download
 
+# Copy go mod files first
+COPY go.mod go.sum ./
+RUN go mod download
+
 # Copy source code
-COPY . .
+COPY cmd/ ./cmd/
+COPY internal/ ./internal/
+COPY pkg/ ./pkg/
+COPY data/ ./data/
 
 # Build the application
 RUN CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build \
     -ldflags='-w -s -extldflags "-static"' \
     -o honeypot \
     ./cmd/honeypot
-
-# Copy data directory
-COPY data/ /app/data/
 
 # Final stage
 FROM alpine:latest
@@ -31,6 +35,9 @@ WORKDIR /app
 
 # Copy binary from builder
 COPY --from=builder /build/honeypot .
+
+# Copy data directory
+COPY --from=builder /build/data/ /app/data/
 
 # Create directories for logs and config
 RUN mkdir -p /app/logs /app/config
