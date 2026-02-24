@@ -29,7 +29,7 @@ func main() {
 	}).Info("starting dasm-honeypot")
 
 	// Create server
-	srv := server.New(log)
+	srv := server.New(log, cfg)
 
 	// HTTP server
 	httpServer := &http.Server{
